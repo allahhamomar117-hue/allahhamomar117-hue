@@ -11,7 +11,7 @@
   <br><br>
 
   <p align="center">
-    <b>Frontend Developer</b> with <b>1.5+ years</b> of experience specializing in building responsive, high-performance web applications using <b>React, TypeScript, TanStack Query, and Tailwind CSS</b>. Focused on clean code, modular component architecture, and seamless API integrations.[cite: 1]
+    <b>Frontend Developer</b> with <b>1.5+ years</b> of experience specializing in building responsive, high-performance web applications using <b>React, TypeScript, TanStack Query, and Tailwind CSS</b>. Focused on clean code, modular component architecture, and seamless API integrations.
   </p>
 
   <!-- Connect & Social Badges -->
