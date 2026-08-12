@@ -72,3 +72,18 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=allahhamomar117-hue&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=allahhamomar117-hue&theme=tokyonight" alt="GitHub Stats" width="49%" />
 </div>
+
+---
+
+### 📫 Connect With Me
+
+* **GitHub:** [github.com/allahhamomar117-hue](https://github.com/allahhamomar117-hue)
+* **LinkedIn:** [linkedin.com/in/omar-alahham](https://linkedin.com/in/omar-alahham)
+* **Email:** [allahhamomar117@gmail.com](mailto:allahhamomar117@gmail.com)
+* **Phone:** [+963 935 408 140](tel:+963935408140)
+
+---
+
+<p align="center">
+  <b>Open to Frontend freelance projects, remote opportunities, and collaboration on scalable web applications.</b>
+</p>
