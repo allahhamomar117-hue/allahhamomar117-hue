@@ -28,10 +28,10 @@
 
 ### 👨‍💻 About Me & Experience
 
-* 💼 **Role:** Frontend Developer[cite: 1]
-* ⏳ **Experience:** 1.5+ Years (Ex-Frontend Developer @ **Drifa** & **Bayan Masters**)[cite: 1]
-* 🎓 **Education:** B.Sc. in Informatics Engineering @ **Syrian Virtual University (SVU)**[cite: 1]
-* 📍 **Location:** Damascus, Syria[cite: 1]
+* 💼 **Role:** Frontend Developer
+* ⏳ **Experience:** 1.5+ Years (Ex-Frontend Developer @ **Drifa** & **Bayan Masters**)
+* 🎓 **Education:** B.Sc. in Informatics Engineering @ **Syrian Virtual University (SVU)**
+* 📍 **Location:** Damascus, Syria
 
 ---
 
